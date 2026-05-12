@@ -1,0 +1,9 @@
+tensorflow==2.16.2
+tensorflow-datasets==4.9.10
+tensorflowjs==4.22.0
+matplotlib==3.10.9
+numpy>=1.26,<2.1
+pillow==12.2.0
+split-folders==0.5.1
+jupyter==1.1.1
+nbformat>=5.10

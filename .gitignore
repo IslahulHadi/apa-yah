@@ -1,0 +1,21 @@
+# Working artifacts created by train.py (dataset, checkpoints, etc.)
+submission/_work/
+submission/train.log
+submission/*.tgz
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
